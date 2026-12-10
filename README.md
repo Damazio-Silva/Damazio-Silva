@@ -30,3 +30,7 @@ Uso IA como ferramenta de apoio no desenvolvimento, sempre entendendo e revisand
 
 - [java-estudos](https://github.com/Damazio-Silva/java-estudos): fundamentos, POO e JavaFX
 - [csharp-estudos](https://github.com/Damazio-Silva/csharp-estudos): fundamentos e POO em C#
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damazio-da-silva-maia)
